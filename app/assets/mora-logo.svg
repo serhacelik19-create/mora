@@ -1,0 +1,18 @@
+<svg width="1180" height="340" viewBox="0 0 1180 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="26" y1="18" x2="298" y2="326" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#47385F"/>
+      <stop offset="1" stop-color="#2E263F"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="61" y1="196" x2="267" y2="135" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F5"/>
+      <stop offset="1" stop-color="#F4E7E2"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="316" height="316" rx="86" fill="url(#background)"/>
+  <path d="M73 222C73 172 100 142 138 142C172 142 188 167 188 195C188 167 204 142 238 142C271 142 287 166 287 202" stroke="url(#flow)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 222C73 250 95 273 123 273" stroke="url(#flow)" stroke-width="27" stroke-linecap="round"/>
+  <circle cx="273" cy="95" r="12" fill="#EE9DA5"/>
+  <text x="390" y="212" fill="#30283E" font-family="Arial Rounded MT Bold, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="178" font-weight="800" letter-spacing="-12">mora</text>
+  <text x="401" y="264" fill="#9D8695" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="5">A MORE HUMAN SOCIAL SPACE</text>
+</svg>

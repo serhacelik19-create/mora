@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "mora",
+    "slug": "mora-social",
+    "version": "1.0.0",
+    "scheme": "mora",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Mora, paylaşmak istediğin fotoğraf ve videolara erişir.",
+          "cameraPermission": "Mora, anını yakalayabilmen için kamerana erişir.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-notifications",
+      "expo-router",
+      "expo-secure-store",
+      "expo-audio",
+      "expo-asset"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.mora-social"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8F3",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
